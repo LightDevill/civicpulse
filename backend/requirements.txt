@@ -1,0 +1,7 @@
+flask>=3.0
+flask-cors>=4.0
+python-dotenv>=1.0
+httpx>=0.27
+# Optional — only needed when triage should run on Claude instead of the
+# built-in rules engine:
+anthropic>=0.40
